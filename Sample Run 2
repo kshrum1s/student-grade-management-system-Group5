@@ -1,0 +1,43 @@
+Welcome to Student Grade Management System
+1.Add Student and Grade
+2.Display All Student and Grades
+3.Find a Student's Grade
+4.Calculate the Class Average
+5.Find the Highest and Lowest Grades
+6.Exit Program
+Please enter your choice (1-6): 
+1
+Enter Students Name: Alice
+Enter Students Grade: 85
+Student name and grade added successfully.
+Welcome to Student Grade Management System
+1.Add Student and Grade
+2.Display All Student and Grades
+3.Find a Student's Grade
+4.Calculate the Class Average
+5.Find the Highest and Lowest Grades
+6.Exit Program
+Please enter your choice (1-6): 
+1
+Enter Students Name: Bob
+Enter Students Grade: 92
+Student name and grade added successfully.
+Welcome to Student Grade Management System
+1.Add Student and Grade
+2.Display All Student and Grades
+3.Find a Student's Grade
+4.Calculate the Class Average
+5.Find the Highest and Lowest Grades
+6.Exit Program
+Please enter your choice (1-6): 
+3
+Enter Students name: Bob
+Bob's Grade: 92.0
+Welcome to Student Grade Management System
+1.Add Student and Grade
+2.Display All Student and Grades
+3.Find a Student's Grade
+4.Calculate the Class Average
+5.Find the Highest and Lowest Grades
+6.Exit Program
+Please enter your choice (1-6): 
