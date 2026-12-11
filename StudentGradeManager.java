@@ -38,10 +38,16 @@ public class StudentGradeManager {
 				if(input.hasNextDouble()) {
 					double grade = input.nextDouble();
 					input.nextLine();
-					names[count]=name;
-					grades[count]=grade;
-					count++;
-					System.out.println("Student name and grade added successfully.");}
+					if(grade < 0 || grade > 100) {
+						System.out.println("Invalid grade. Please enter value between 0 and 100.");
+					}
+					else {
+						names[count]=name;
+						grades[count]=grade;
+						count++;
+						System.out.println("Student name and grade added successfully.");
+					}
+				}
 				else {
 					System.out.println("Invalid grade. Please enter value between 0 and 100.");
 					input.nextLine();
